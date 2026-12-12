@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Kimniloo 👋
 
-<!--
-**Kimniloo/Kimniloo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Builder of small, sharp web products. I ship static, fast, no-build sites.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it is | Live |
+|---|---|---|
+| **QuantumVault** | Premium digital-products storefront — templates, UI kits, ebooks & presets. Pure HTML/CSS/JS. | https://kimniloo.github.io/quantumvault/ |
+| **Taskcash** | Task & cashflow tracker. | — |
+
+## Toolbox
+
+`HTML` · `CSS` · `JavaScript` · `Python` · `Git`
+
+## Reach me
+
+- GitHub: [@Kimniloo](https://github.com/Kimniloo)
